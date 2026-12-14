@@ -79,11 +79,13 @@ HELLO WORLD, I'M
 
 ---
 
+
 <h2 align="center">My Contribution Journey</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BethelSalazar/BethelSalazar/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" />
+  <img src="https://raw.githubusercontent.com/BethelSalazar/BethelSalazar/output/github-contribution-grid-snake.svg?v=2" width="100%" alt="Contribution Snake" />
 </p>
+
 
 ---
 
