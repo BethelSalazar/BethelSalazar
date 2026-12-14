@@ -57,4 +57,36 @@ HELLO WORLD, I'M
 
 ---
 
-<p align="center">Always curious. Always building. ♡</p>
+<h2 align="center">Skill Analytics</h2>
+
+<p align="center">
+  <sub>Self-assessed proficiency</sub>
+</p>
+
+<p align="center">
+  <img src="assets/skill-analytics.gif" width="720" alt="Python 90%, SQL 85%, MongoDB 75%, PHP 85%, Laravel 90%, Odoo 90%, Power BI 85%, Looker 80%, Google Colab 90%, ETL 90%, Make 85%, Zapier 80%, Cursor 85%, Codex 80%, OpenCode 75%" />
+</p>
+
+---
+
+<h2 align="center">GitHub Stats</h2>
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=BethelSalazar&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=f6a5d1&amp;text_color=e7d9ef&amp;icon_color=c8a6ef&amp;border_color=574269" alt="GitHub Stats" />
+
+  <img width="48%" src="https://streak-stats.demolab.com?user=BethelSalazar&amp;background=0D1117&amp;ring=F6A5D1&amp;fire=F6A5D1&amp;currStreakLabel=C8A6EF&amp;sideLabels=E7D9EF&amp;dates=C8A6EF&amp;currStreakNum=F6A5D1&amp;sideNums=F6A5D1&amp;border=574269" alt="Contribution Streak" />
+</p>
+
+---
+
+<h2 align="center">My Contribution Journey</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BethelSalazar/BethelSalazar/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" />
+</p>
+
+---
+
+<p align="center">
+  Always curious. Always building. ♡
+</p>
